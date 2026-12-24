@@ -43,10 +43,10 @@ I value **clarity over cleverness** and **impact over ceremony**.
 ### 🏗️ Featured Project
 
 **🛍️ [Shop — E-Commerce System](https://github.com/paradisehuman/Shop)**  
-A full-featured e-commerce platform built with **ASP.NET Core** & **DDD** principles:  
-Products, baskets, discounts, and orders — all event-driven and test-first.
+An e-commerce backend built with **ASP.NET Core** & **DDD** principles:  
+Products, baskets, discounts, and orders, with a transactional outbox, optimistic concurrency, and one-command Docker setup.
 
-**Tech:** .NET 8 · EF Core · RabbitMQ · MassTransit · xUnit · Moq · Docker · SQL Server  
+**Tech:** .NET 10 · EF Core · RabbitMQ · Rebus · SQL Server · Docker · xUnit · GitHub Actions  
 
 <p align="center">
   <a href="https://github.com/paradisehuman/Shop">
