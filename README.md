@@ -69,8 +69,8 @@ Products, baskets, discounts, and orders, with a transactional outbox, optimisti
 ---
 
 ### 🧩 Currently Exploring
-- Event streaming with **Kafka** & **MassTransit**
-- **Distributed caching** and **outbox/inbox** patterns
+- Event streaming with **Kafka**
+- **Distributed caching**
 - Performance profiling and **observability tooling** in .NET
 - Go for high-throughput services
 
