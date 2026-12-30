@@ -13,9 +13,9 @@ I have 11+ years of experience in .NET, mainly backend, across travel, fintech a
 - **Performance:** resolved production SQL timeouts by splitting 16+ EF Core queries, and cut the opening time of 500-ticket orders from ~6 s to 0.2 s (development build).
 - **.NET upgrades:** moved three services to .NET 10 and 11, writing characterization tests first with Claude Code and Codex.
 
-## Featured project: [Shop](https://github.com/paradisehuman/Shop)
+## Featured project: [Shop](https://github.com/paradisehuman/shop)
 
-[![CI](https://github.com/paradisehuman/Shop/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/paradisehuman/Shop/actions/workflows/ci.yml)
+[![CI](https://github.com/paradisehuman/shop/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/paradisehuman/shop/actions/workflows/ci.yml)
 
 My work code is private, so this project shows how I design and test. It is an e-commerce backend in .NET 10 with Domain-Driven Design.
 
