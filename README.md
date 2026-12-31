@@ -13,18 +13,19 @@ I have 11+ years of experience in .NET, mainly backend, across travel, fintech a
 - **Performance:** resolved production SQL timeouts by splitting 16+ EF Core queries, and cut the opening time of 500-ticket orders from ~6 s to 0.2 s (development build).
 - **.NET upgrades:** moved three services to .NET 10 and 11, writing characterization tests first with Claude Code and Codex.
 
-## Featured project: [Shop](https://github.com/paradisehuman/shop)
+## Featured project: [Basketry](https://github.com/paradisehuman/basketry)
 
-[![CI](https://github.com/paradisehuman/shop/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/paradisehuman/shop/actions/workflows/ci.yml)
+[![CI](https://github.com/paradisehuman/basketry/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/paradisehuman/basketry/actions/workflows/ci.yml)
 
-My work code is private, so this project shows how I design and test. It is an e-commerce backend in .NET 10 with Domain-Driven Design.
+My work code is private, so this project shows how I design and test. It is an open-source online shop in .NET 11 with Domain-Driven Design, from product to payment, shipping and returns.
 
 - **No lost or repeated events:** a transactional outbox and an inbox keep purchases correct when RabbitMQ goes down or sends an event twice.
 - **No overselling:** when 15 requests arrive at once for the last item, only one gets it.
-- **Tested against the real thing:** API tests run with SQL Server and RabbitMQ in containers, on every pull request.
+- **Tested against the real thing:** 550+ .NET tests with 99% line coverage run on every pull request, including API tests with SQL Server and RabbitMQ in containers.
+- **A UI on top:** a React app reads through GraphQL and makes changes through REST.
 - **Easy to try:** `docker compose up --build` starts everything.
 
-I did the recent work with Claude Code, through pull requests checked by CI.
+I build it with Claude Code, through pull requests checked by CI.
 
 ## Skills
 
@@ -37,4 +38,4 @@ I did the recent work with Claude Code, through pull requests checked by CI.
 | Testing | xUnit, SpecFlow, Selenium, Testcontainers |
 | AI | Claude Code, Codex, OpenAI API |
 | Frontend and other | TypeScript, Vue 3, Blazor, Go |
-| Currently learning | Terraform, React, GraphQL |
+| Currently learning, in Basketry | Terraform, React, GraphQL |
